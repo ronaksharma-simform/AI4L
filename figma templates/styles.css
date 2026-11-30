@@ -1,0 +1,384 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Newsreader:wght@400;500&display=swap");
+
+/* Design tokens (from the Figma "Figma basics" file) */
+:root {
+  --text: #000000;
+  --bg: #ffffff;
+  --green: #426b1f;
+  --card: #fafaf5;
+  --border: #e6e6e6;
+  --icon-grey: #6d6d6d;
+  --font-heading: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 1440px;
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 20.8px;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Fixed 1440px stage: the design only exists at desktop width */
+.page {
+  position: relative;
+  width: 1440px;
+  margin: 0 auto;
+  background: var(--bg);
+}
+
+/* ---------- Shared header (1440 x 112) ---------- */
+.site-header {
+  display: flex;
+  align-items: center;
+  width: 1440px;
+  height: 112px;
+  padding: 0 96px;
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 32px;
+  letter-spacing: -0.32px;
+  color: var(--green);
+  margin-right: auto;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.8px;
+}
+
+.site-nav a {
+  text-align: center;
+}
+
+.site-nav .basket {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 126px;
+  height: 48px;
+  margin-left: 8px;
+  background: var(--green);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ---------- Shared pieces ---------- */
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--green);
+  color: #fff;
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+
+.card {
+  background: var(--card);
+  border: 2px solid var(--border);
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  background: #d9d9d9;
+  color: var(--icon-grey);
+  font-size: 12px;
+  line-height: 16px;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* ---------- Homepage ---------- */
+.home {
+  min-height: 2092px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 64px;
+}
+
+.hero h1 {
+  width: 1020px;
+  font-family: var(--font-heading);
+  font-size: 64px;
+  font-weight: 400;
+  line-height: 76.8px;
+  letter-spacing: -1.28px;
+  text-align: center;
+}
+
+.hero .btn {
+  width: 227px;
+  height: 64px;
+  margin-top: 32px;
+  font-size: 20px;
+  line-height: 26px;
+}
+
+.hero-image {
+  width: 780px;
+  height: 480px;
+  margin-top: 48px;
+}
+
+.belief {
+  display: grid;
+  grid-template-columns: 822px 504px;
+  column-gap: 18px;
+  padding-left: 48px;
+  margin-top: 80px;
+}
+
+.belief .label {
+  grid-column: 1;
+  grid-row: 1;
+  margin-bottom: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22.4px;
+  letter-spacing: 0.56px;
+}
+
+.belief .body {
+  grid-column: 1;
+  grid-row: 2;
+  width: 822px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 32px;
+}
+
+.belief .body p + p {
+  margin-top: 32px;
+}
+
+.side-image {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  width: 504px;
+  height: 693px;
+}
+
+.caption {
+  grid-column: 1 / span 2;
+  grid-row: 3;
+  justify-self: start;
+  width: 736px;
+  margin-top: 16px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22.4px;
+  letter-spacing: -0.14px;
+}
+
+/* ---------- Cart ---------- */
+.cart {
+  position: relative;
+  min-height: 1024px;
+}
+
+.page-heading {
+  position: relative;
+  width: 1440px;
+  height: 149px;
+  padding: 8px 96px 0;
+}
+
+.page-heading .count {
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 26px;
+}
+
+.page-heading h1 {
+  font-family: var(--font-heading);
+  font-size: 64px;
+  font-weight: 400;
+  line-height: 76.8px;
+  letter-spacing: -1.28px;
+}
+
+.page-heading .divider {
+  position: absolute;
+  left: 96px;
+  bottom: 0;
+  width: 1248px;
+  height: 0;
+  border-top: 2px solid var(--border);
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.cart-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  padding: 32px 96px 0;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 821px;
+}
+
+.cart-row {
+  position: relative;
+  width: 821px;
+  height: 159px;
+}
+
+.cart-row .product-image {
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  width: 160px;
+  height: 160px;
+}
+
+.cart-row .name,
+.cart-row .unit,
+.cart-row .line-total {
+  position: absolute;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.cart-row .name {
+  top: 20px;
+  left: 184px;
+}
+
+.cart-row .unit {
+  top: 54px;
+  left: 184px;
+  color: var(--green);
+}
+
+.cart-row .line-total {
+  top: 20px;
+  right: 22px;
+  text-align: right;
+}
+
+.qty {
+  position: absolute;
+  left: 184px;
+  top: 91px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 128px;
+  height: 40px;
+  padding: 0 2px 0 12px;
+  background: #fff;
+  border: 2px solid #000;
+  font-size: 16px;
+  line-height: 20.8px;
+}
+
+.qty .value {
+  font-weight: 700;
+}
+
+.qty .value.semibold {
+  font-weight: 600;
+}
+
+.qty svg {
+  display: block;
+  width: 32px;
+  height: 32px;
+}
+
+.summary {
+  position: relative;
+  width: 395px;
+  height: 318px;
+  padding: 22px;
+}
+
+.summary h2 {
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.summary .rows {
+  margin-top: 24px;
+}
+
+.summary .row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  line-height: 20.8px;
+}
+
+.summary .row + .row {
+  margin-top: 11px;
+}
+
+.summary .row.total {
+  margin-top: 32px;
+  font-weight: 600;
+}
+
+.summary .pay {
+  position: absolute;
+  left: 22px;
+  bottom: 22px;
+  width: 347px;
+  height: 48px;
+  justify-content: space-between;
+  padding: 0 8px 0 16px;
+  font-size: 16px;
+  line-height: 20.8px;
+}
+
+.summary .pay svg {
+  display: block;
+  width: 32px;
+  height: 32px;
+}
