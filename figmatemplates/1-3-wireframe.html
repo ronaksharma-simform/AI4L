@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>1.3 - Wireframe</title>
+<style>
+html, body { margin: 0; padding: 0; }
+*, *::before, *::after { box-sizing: border-box; }
+body { background: #F1F0EE; font-family: 'Geist', 'Inter', Arial, Helvetica, sans-serif; }
+.frame { width: 1600px; height: 900px; position: relative; overflow: hidden; background: #F1F0EE; }
+.ph { flex: none; background: rgba(16, 16, 16, 0.06); }
+.ph-light { flex: none; background: rgba(255, 255, 255, 0.2); }
+.product-shots { position: absolute; top: 0; width: 923px; height: 900px; background: #98EAFD; }
+.left { position: absolute; left: 0; top: 0; width: 677px; height: 900px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; padding: 64px; }
+.content { width: 549px; display: flex; flex-direction: column; gap: 24px; flex: none; }
+.icon { width: 32px; height: 32px; padding: 4px; background: #FF79FF; flex: none; }
+.stack { width: 549px; display: flex; flex-direction: column; flex: none; }
+.eyebrow { margin: 0; width: 549px; font-family: 'Geist Mono', ui-monospace, Menlo, Consolas, monospace; font-weight: 500; font-size: 17px; line-height: 20px; letter-spacing: -0.34px; color: #FF00F4; }
+.heading { margin: 0; width: 549px; font-weight: 400; font-size: 48px; line-height: 57.6px; letter-spacing: -1.44px; color: #101010; }
+.text { margin: 0; width: 510px; font-weight: 400; font-size: 20px; line-height: 28px; letter-spacing: -0.2px; color: #343434; }
+.bottom { width: 549px; display: flex; flex-direction: column; justify-content: flex-end; flex: none; }
+.features { width: 549px; display: flex; flex-direction: column; justify-content: center; gap: 16px; flex: none; }
+.pillar { width: 549px; height: 52px; }
+.card { width: 549px; padding: 32px; display: flex; flex-direction: column; justify-content: flex-end; background: #F1F0EE; border: 1px solid #1B1919; flex: none; }
+.card-heading { margin: 0; width: 485px; font-weight: 400; font-size: 24px; line-height: 33.6px; letter-spacing: -0.48px; color: #101010; }
+.card-text { margin: 0; width: 485px; font-weight: 400; font-size: 20px; line-height: 28px; letter-spacing: -0.2px; color: #343434; }
+.pillar { display: flex; flex-direction: row; gap: 8px; }
+.pillar-icon { width: 26px; height: 26px; padding: 4px; display: flex; flex-direction: row; justify-content: center; align-items: center; border: 1px solid #1B1919; flex: none; }
+.glyph { width: 16px; height: 16px; background: rgba(16, 16, 16, 0.15); flex: none; }
+.pillar-text { width: 515px; height: 52px; display: flex; flex-direction: column; gap: 4px; flex: none; }
+.pillar-title { margin: 0; width: 515px; height: 24px; font-weight: 500; font-size: 18px; line-height: 24px; color: #101010; }
+.pillar-desc { margin: 0; width: 515px; height: 24px; font-weight: 400; font-size: 16px; line-height: 24px; color: #8A8A8A; }
+.links { display: flex; flex-direction: column; gap: 16px; padding-top: 8px; flex: none; }
+.link-row { width: 368px; height: 26px; display: flex; flex-direction: row; gap: 8px; flex: none; }
+.link-icon { width: 24px; height: 26px; padding-top: 2px; flex: none; }
+.link-icon i { display: block; width: 24px; height: 24px; background: rgba(16, 16, 16, 0.15); }
+.link { margin: 0; width: 336px; height: 24px; font-weight: 500; font-size: 18px; line-height: 24px; color: #161616; }
+.btn-row { display: flex; flex-direction: row; justify-content: center; align-items: flex-end; gap: 10px; padding: 8px 0; flex: none; }
+.btn-text { margin: 0; height: 24px; font-weight: 500; font-size: 18px; line-height: 24px; color: #101010; }
+.block { width: 549px; display: flex; flex-direction: column; flex: none; }
+.wrapper { width: 450px; display: flex; flex-direction: column; gap: 12px; flex: none; }
+.instr { margin: 0; width: 450px; height: 30px; font-weight: 400; font-size: 20px; line-height: 28px; letter-spacing: -0.2px; color: #101010; }
+.steps { width: 450px; display: flex; flex-direction: column; gap: 8px; flex: none; }
+.step { margin: 0; width: 450px; font-weight: 400; font-size: 18px; line-height: 24px; color: #343434; }
+</style>
+</head>
+<body>
+<div class="frame">
+<div class="left">
+  <div class="content" style="height:222px">
+    <div class="icon"><!-- Brand-Icon instance --></div>
+    <div class="stack" style="height:166px;gap:16px">
+      <p class="eyebrow">What is Relume?</p>
+      <h2 class="heading" style="height:58px">Sitemap to wireframes</h2>
+      <p class="text" style="height:56px">Your sitemap becomes a wireframe in one click, guided by AI and built from expert-made components.</p>
+    </div>
+  </div>
+  <div class="bottom" style="height:332px">
+  <div class="features" style="height:188px">
+    <div class="pillar"><div class="pillar-icon"><div class="glyph"><!-- icon-block-width-1:2 --></div></div><div class="pillar-text"><p class="pillar-title">1,000+ components</p><p class="pillar-desc">A library of human-made components covering every section.</p></div></div>
+    <div class="pillar"><div class="pillar-icon"><div class="glyph"><!-- icon-title --></div></div><div class="pillar-text"><p class="pillar-title">Already speaks like your brand</p><p class="pillar-desc">Every section ships with copy created from your brief.</p></div></div>
+    <div class="pillar"><div class="pillar-icon"><div class="glyph"><!-- icon-group --></div></div><div class="pillar-text"><p class="pillar-title">Designed by experts, not AI guesses</p><p class="pillar-desc">Every component is built by expert designers, not an AI's best guess.</p></div></div>
+  </div>
+  </div>
+</div>
+<div class="product-shots" style="left:677px"><!-- Product Shots instance: placeholder --></div>
+</div>
+</body>
+</html>
