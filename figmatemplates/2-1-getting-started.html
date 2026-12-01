@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2.1 - Getting started</title>
+<style>
+html, body { margin: 0; padding: 0; }
+*, *::before, *::after { box-sizing: border-box; }
+body { background: #F1F0EE; font-family: 'Geist', 'Inter', Arial, Helvetica, sans-serif; }
+.frame { width: 1600px; height: 900px; position: relative; overflow: hidden; background: #F1F0EE; }
+.ph { flex: none; background: rgba(16, 16, 16, 0.06); }
+.ph-light { flex: none; background: rgba(255, 255, 255, 0.2); }
+.product-shots { position: absolute; top: 0; width: 923px; height: 900px; background: #98EAFD; }
+.left { position: absolute; left: 0; top: 0; width: 677px; height: 900px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; padding: 64px; }
+.content { width: 549px; display: flex; flex-direction: column; gap: 24px; flex: none; }
+.icon { width: 32px; height: 32px; padding: 4px; background: #FF79FF; flex: none; }
+.stack { width: 549px; display: flex; flex-direction: column; flex: none; }
+.eyebrow { margin: 0; width: 549px; font-family: 'Geist Mono', ui-monospace, Menlo, Consolas, monospace; font-weight: 500; font-size: 17px; line-height: 20px; letter-spacing: -0.34px; color: #FF00F4; }
+.heading { margin: 0; width: 549px; font-weight: 400; font-size: 48px; line-height: 57.6px; letter-spacing: -1.44px; color: #101010; }
+.text { margin: 0; width: 510px; font-weight: 400; font-size: 20px; line-height: 28px; letter-spacing: -0.2px; color: #343434; }
+.bottom { width: 549px; display: flex; flex-direction: column; justify-content: flex-end; flex: none; }
+.features { width: 549px; display: flex; flex-direction: column; justify-content: center; gap: 16px; flex: none; }
+.pillar { width: 549px; height: 52px; }
+.card { width: 549px; padding: 32px; display: flex; flex-direction: column; justify-content: flex-end; background: #F1F0EE; border: 1px solid #1B1919; flex: none; }
+.card-heading { margin: 0; width: 485px; font-weight: 400; font-size: 24px; line-height: 33.6px; letter-spacing: -0.48px; color: #101010; }
+.card-text { margin: 0; width: 485px; font-weight: 400; font-size: 20px; line-height: 28px; letter-spacing: -0.2px; color: #343434; }
+.pillar { display: flex; flex-direction: row; gap: 8px; }
+.pillar-icon { width: 26px; height: 26px; padding: 4px; display: flex; flex-direction: row; justify-content: center; align-items: center; border: 1px solid #1B1919; flex: none; }
+.glyph { width: 16px; height: 16px; background: rgba(16, 16, 16, 0.15); flex: none; }
+.pillar-text { width: 515px; height: 52px; display: flex; flex-direction: column; gap: 4px; flex: none; }
+.pillar-title { margin: 0; width: 515px; height: 24px; font-weight: 500; font-size: 18px; line-height: 24px; color: #101010; }
+.pillar-desc { margin: 0; width: 515px; height: 24px; font-weight: 400; font-size: 16px; line-height: 24px; color: #8A8A8A; }
+.links { display: flex; flex-direction: column; gap: 16px; padding-top: 8px; flex: none; }
+.link-row { width: 368px; height: 26px; display: flex; flex-direction: row; gap: 8px; flex: none; }
+.link-icon { width: 24px; height: 26px; padding-top: 2px; flex: none; }
+.link-icon i { display: block; width: 24px; height: 24px; background: rgba(16, 16, 16, 0.15); }
+.link { margin: 0; width: 336px; height: 24px; font-weight: 500; font-size: 18px; line-height: 24px; color: #161616; }
+.btn-row { display: flex; flex-direction: row; justify-content: center; align-items: flex-end; gap: 10px; padding: 8px 0; flex: none; }
+.btn-text { margin: 0; height: 24px; font-weight: 500; font-size: 18px; line-height: 24px; color: #101010; }
+.block { width: 549px; display: flex; flex-direction: column; flex: none; }
+.wrapper { width: 450px; display: flex; flex-direction: column; gap: 12px; flex: none; }
+.instr { margin: 0; width: 450px; height: 30px; font-weight: 400; font-size: 20px; line-height: 28px; letter-spacing: -0.2px; color: #101010; }
+.steps { width: 450px; display: flex; flex-direction: column; gap: 8px; flex: none; }
+.step { margin: 0; width: 450px; font-weight: 400; font-size: 18px; line-height: 24px; color: #343434; }
+</style>
+</head>
+<body>
+<div class="frame">
+<div class="left">
+  <div class="content" style="height:520px">
+    <div class="icon"><!-- Brand-Icon instance --></div>
+    <div class="stack" style="height:464px;gap:32px">
+      <div class="block" style="height:152px;gap:16px">
+        <p class="eyebrow">Getting Started</p>
+        <h2 class="heading" style="height:116px">How You Might Have Gotten Here</h2>
+      </div>
+      <div class="block" style="height:280px;gap:20px">
+        <div class="pillar" style="width:549px;height:130px"><div class="pillar-icon" style="width:32px;height:32px;padding:4.92px;border-width:1.23px"><div class="glyph"></div></div><div style="width:509px;height:130px;display:flex;flex-direction:column;gap:4px;flex:none"><p style="margin:0;height:34px;font-size:24px;line-height:33.6px;letter-spacing:-0.48px;color:#101010">Relume</p><p style="margin:0;height:48px;font-size:18px;line-height:24px;color:#8A8A8A">You used "Export to Figma" on Relume to bring your sitemap, wireframe, or design into Figma.</p><div class="btn-row" style="width:509px;height:40px"><p class="btn-text" style="width:509px">Next: Step 1 </p></div></div></div>
+        <div class="pillar" style="width:549px;height:130px"><div class="pillar-icon" style="width:32px;height:32px;padding:4.92px;border-width:1.23px"><div class="glyph"></div></div><div style="width:509px;height:130px;display:flex;flex-direction:column;gap:4px;flex:none"><p style="margin:0;height:34px;font-size:24px;line-height:33.6px;letter-spacing:-0.48px;color:#101010">Figma Community</p><p style="margin:0;height:48px;font-size:18px;line-height:24px;color:#8A8A8A">Or you found the Relume Figma Kit on the Figma Community: 1,000+ components and wireframes, ready to use.</p><div class="btn-row" style="width:509px;height:40px"><p class="btn-text" style="width:509px">Relume's components</p></div></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="card" style="height:162px;gap:8px">
+    <h3 class="card-heading" style="height:34px">Fastest option</h3>
+    <p class="card-text" style="height:56px">Manually assembling components in Figma is possible, but it’s much slower than using Site Builder.</p>
+  </div>
+</div>
+<div class="product-shots" style="left:677px"><!-- Product Shots instance: placeholder --></div>
+</div>
+</body>
+</html>
