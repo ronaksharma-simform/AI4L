@@ -1,0 +1,106 @@
+/* Shopping cart (Figma node 2610:16727), frame 1440x1024. */
+body { height: 1024px; }
+
+/* The cart frame uses a 4px radius on the header button. */
+.site-header .cart-btn { border-radius: 4px; }
+
+.page-heading .subtitle { left: 301px; font-weight: 300; }
+
+.line-item {
+  left: 96px;
+  width: 821px;
+  height: 159px;
+}
+.line-item .thumb {
+  left: -2px;
+  top: -2px;
+  bottom: -3px;
+  width: 160px;
+  object-fit: cover;
+}
+.line-item .name,
+.line-item .unit,
+.line-item .total {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.line-item .name  { left: 182px; top: 22px; }
+.line-item .unit  { left: 182px; top: 52px; color: var(--green); }
+.line-item .total { right: 22px; top: 22px; text-align: right; }
+
+.qty {
+  left: 182px;
+  bottom: 22px;
+  width: 128px;
+  height: 40px;
+  background: #fff;
+  border: 2px solid var(--input-border);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.qty input {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0 46px 0 14px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 16px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: #000;
+}
+.qty input.semi { font-weight: 600; }
+.qty img {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  width: 32px;
+  height: 32px;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.summary {
+  left: 949px;
+  top: 301px;
+  width: 395px;
+  height: 318px;
+}
+.summary .row,
+.summary .summary-title {
+  font-size: 16px;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.summary .summary-title { left: 22px; top: 22px; font-size: 20px; font-weight: 600; }
+.summary .label { left: 22px; }
+.summary .value { right: 22px; text-align: right; }
+.summary .r-sub   { top: 80px; }
+.summary .r-ship  { top: 117px; }
+.summary .r-tax   { top: 154px; }
+.summary .label.r-total { top: 191px; font-weight: 600; }
+.summary .value.r-total { top: 188px; font-weight: 600; }
+
+.pay-btn {
+  left: 22px;
+  right: 22px;
+  bottom: 22px;
+  height: 48px;
+  padding: 0 0 0 24px;
+  font-size: 16px;
+  text-align: left;
+}
+.pay-btn img {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  width: 32px;
+  height: 32px;
+  transform: translateY(-50%);
+}

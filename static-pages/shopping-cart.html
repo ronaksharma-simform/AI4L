@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1440">
+  <title>World Peas – Shopping cart</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">World Peas</a>
+    <nav>
+      <a class="nav-link nav-shop" href="product-page.html">Shop</a>
+      <a class="nav-link nav-news" href="#">Newstand</a>
+      <a class="nav-link nav-who" href="#">Who we are</a>
+      <a class="nav-link nav-profile" href="#">My profile</a>
+    </nav>
+    <a class="btn cart-btn" href="shopping-cart.html">Basket (3)</a>
+  </header>
+  <div class="page-heading">
+    <p class="subtitle">3 items</p>
+    <h1 class="title">Basket</h1>
+    <div class="divider"><img src="assets/divider.svg" width="1256" height="10" alt=""></div>
+  </div>
+
+  <main>
+    <article class="card line-item" style="top: 301px">
+      <img class="thumb" src="assets/cart-tomato.png" width="160" height="160" alt="Heirloom tomatoes">
+      <h2 class="name">Heirloom tomato</h2>
+      <p class="total">$5.99</p>
+      <p class="unit">$5.99 / lb</p>
+      <div class="qty">
+        <input type="text" class="semi" value="1 lb" readonly aria-label="Quantity of heirloom tomato">
+        <img src="assets/icon-quantity.svg" width="32" height="32" alt="">
+      </div>
+    </article>
+    <article class="card line-item" style="top: 491px">
+      <img class="thumb" src="assets/cart-ginger.png" width="160" height="160" alt="Organic ginger">
+      <h2 class="name">Organic ginger</h2>
+      <p class="total">$6.50</p>
+      <p class="unit">$12.99 / lb</p>
+      <div class="qty">
+        <input type="text" class="" value="0.5 lb" readonly aria-label="Quantity of organic ginger">
+        <img src="assets/icon-quantity.svg" width="32" height="32" alt="">
+      </div>
+    </article>
+    <article class="card line-item" style="top: 681px">
+      <img class="thumb" src="assets/cart-onion.png" width="160" height="160" alt="Sweet onions">
+      <h2 class="name">Sweet onion</h2>
+      <p class="total">$14.95</p>
+      <p class="unit">$2.99 / lb</p>
+      <div class="qty">
+        <input type="text" class="" value="5 lb" readonly aria-label="Quantity of sweet onion">
+        <img src="assets/icon-quantity.svg" width="32" height="32" alt="">
+      </div>
+    </article>
+
+    <aside class="card summary">
+      <h2 class="summary-title">Order summary</h2>
+      <p class="row label r-sub">Subtotal</p>
+      <p class="row value r-sub">$27.44</p>
+      <p class="row label r-ship">Shipping</p>
+      <p class="row value r-ship">$3.99</p>
+      <p class="row label r-tax">Tax</p>
+      <p class="row value r-tax">$2.00</p>
+      <p class="row label r-total">Total</p>
+      <p class="row value r-total">$33.43</p>
+      <a class="btn pay-btn" href="#">Continue to payment<img src="assets/icon-arrow.svg" width="32" height="32" alt=""></a>
+    </aside>
+  </main>
+</body>
+</html>
