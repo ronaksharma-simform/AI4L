@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, monospace;
+
+  --color-canvas: #f1f0ee;
+  --color-ink: #101010;
+  --color-body: #343434;
+  --color-muted: #8a8a8a;
+  --color-link: #161616;
+  --color-accent: #ff00f4;
+  --color-brand: #ff79ff;
+  --color-lime: #d5f89d;
+  --color-shot: #98eafd;
+  --color-hairline: rgba(27, 25, 25, 0.1);
+}
+
+body {
+  margin: 0;
+  background: #d9d8d5;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
