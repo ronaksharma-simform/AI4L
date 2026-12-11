@@ -109,6 +109,17 @@ There are two general modes of using AI4L, each with its own advantages:
 * [Using CLI Environments](docs/Using-CLI-Environments.md)
 
 
+## Checking your changes
+
+AI4L has no test suite, and no build or lint step. The check is the `/check` skill. It verifies that version numbers and badges match the VERSION file, that item numbering in `prompts/ER.md` has no gaps or duplicates, and that the MCP configs are consistent.
+
+Run `/check` after editing `prompts/ER.md`, `.claude/agents/` or `.claude/skills/`. Edit `.claude/`, not the generated copies in `.codex/`, `.agents/`, `.opencode/` and `.cursor/`. `/check` does not regenerate those copies.
+
+To confirm the repo layout, run:
+
+    ls .mcp.json prompts/ER.md prompts/PERSONA.md .claude/agents .claude/skills
+
+
 ## What to expect from AI4L
 
 Here are some [examples of evidence reviews and audits](docs/Examples.md) created with AI4L.
